@@ -1,5 +1,7 @@
 package com.example.student.service;
 
+import java.util.List;
+
 import org.springframework.stereotype.Service;
 
 import com.example.student.entity.Employee;
@@ -16,5 +18,10 @@ public class EmployeeService {
 
 	public Employee saveEmployees(Employee employee) {
 		return empRepo.save(employee);
+	}
+	
+	public List<Employee> getAllEmployees(){ 
+		
+		return empRepo.findAll();
 	}
 }
